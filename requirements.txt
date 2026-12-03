@@ -1,0 +1,6 @@
+streamlit
+langgraph>=1.0
+langchain>=1.0
+langchain-groq
+langgraph-checkpoint-sqlite
+python-dotenv
